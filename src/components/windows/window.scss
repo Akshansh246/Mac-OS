@@ -1,0 +1,52 @@
+.window{
+    background-color: #060606;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    height: 100%;
+    color: rgb(168,168,168);
+    
+    .nav{
+        padding:0.5rem 0.75rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        border-bottom: 1px solid rgba(245, 245, 245, 0.363);
+        font-weight: 500;
+
+        .dots{
+            display: flex;
+            gap: 0.15rem;
+            
+            .dot{
+                height: 12px;
+                width: 12px;
+                background-color: #fff;
+                border-radius: 50%;
+                cursor: default;
+            }
+            .red{
+                background-color: #eb3535;
+            }
+            .yellow{
+                background-color: rgb(247,247,81);
+            }
+            .green{
+                background-color: rgb(27,228,0);
+            }
+        }
+
+    }
+
+    .main-content{
+        height: 100%;
+    }
+
+    *::-webkit-scrollbar{
+        width: 8px;
+    }
+    *::-webkit-scrollbar-thumb{
+        background-color: rgba(168,168,168,0.4);
+        border-radius: 4px;
+    }
+
+}

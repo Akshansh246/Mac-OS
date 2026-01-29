@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee",
+    "title": "React",
+    "description": "A JavaScript library for building fast and interactive user interfaces.",
+    "tags": ["javascript", "react", "frontend"],
+    "repolink": "https://github.com/facebook/react",
+    "demolink": "https://react.dev/"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1505685296765-3a2736de412f",
+    "title": "Tailwind CSS",
+    "description": "Utility-first CSS framework for rapidly building modern websites.",
+    "tags": ["css", "tailwind", "ui"],
+    "repolink": "https://github.com/tailwindlabs/tailwindcss",
+    "demolink": "https://tailwindcss.com/"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+    "title": "Next.js",
+    "description": "React framework for production with server-side rendering and routing.",
+    "tags": ["react", "nextjs", "fullstack"],
+    "repolink": "https://github.com/vercel/next.js",
+    "demolink": "https://nextjs.org/"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2",
+    "title": "Express.js",
+    "description": "Minimal and flexible Node.js web application framework.",
+    "tags": ["nodejs", "backend", "api"],
+    "repolink": "https://github.com/expressjs/express",
+    "demolink": "https://expressjs.com/"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5",
+    "title": "Material UI",
+    "description": "React UI library implementing Google’s Material Design.",
+    "tags": ["react", "ui", "material"],
+    "repolink": "https://github.com/mui/material-ui",
+    "demolink": null
+  }
+]
